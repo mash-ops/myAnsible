@@ -1,0 +1,34 @@
+    _              _ _     _      
+   / \   _ __  ___(_) |__ | | ___ 
+  / _ \ | '_ \/ __| | '_ \| |/ _ \
+ / ___ \| | | \__ \ | |_) | |  __/
+/_/   \_\_| |_|___/_|_.__/|_|\___|
+
+[my venv Anisble Environment]
+
+ansible [core 2.18.7]
+python version = 3.12.1 (main, Oct  7 2024, 00:00:00) [GCC 11.4.1 20231218 (Red Hat 11.4.1-3)] (~/auto/venv/bin/python3.12)
+jinja version = 3.1.6
+libyaml = True
+
+[Python script, ASCII text executable]:
+~/.local/bin/ansible             ~/.local/bin/ansible-lint
+~/.local/bin/ansible-builder     ~/.local/bin/ansible-navigator
+~/.local/bin/ansible-config      ~/.local/bin/ansible-playbook
+~/.local/bin/ansible-connection  ~/.local/bin/ansible-pull
+~/.local/bin/ansible-console     ~/.local/bin/ansible-runner
+~/.local/bin/ansible-doc         ~/.local/bin/ansible-test
+~/.local/bin/ansible-galaxy      ~/.local/bin/ansible-vault
+~/.local/bin/ansible-inventory
+
+ansible-runner: https://docs.ansible.com/projects/runner/en/latest/intro/#intro
+    These are common Ansible Runner commands:    
+        execute a playbook contained in an ansible-runner directory:    
+            ansible-runner run /tmp/private -p playbook.yml
+            ansible-runner start /tmp/private -p playbook.yml
+            ansible-runner stop /tmp/private
+            ansible-runner is-alive /tmp/private
+        directly execute ansible primitives:
+            ansible-runner run . -r role_name --hosts myhost
+            ansible-runner run . -m command -a "ls -l" --hosts myhost
+
